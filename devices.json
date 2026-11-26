@@ -1,0 +1,20 @@
+{
+  "bike": {
+    "kind": "frame"
+  },
+  "front": {
+    "modulus": 256
+  },
+  "rear": {
+    "modulus": 256
+  },
+  "stand": {
+    "kind": "contact"
+  },
+  "geo": {
+    "kind": "synthetic_range"
+  },
+  "desk": {
+    "kind": "service"
+  }
+}

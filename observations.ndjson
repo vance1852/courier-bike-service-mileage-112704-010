@@ -1,0 +1,17 @@
+{"seq": 1, "device": "bike", "kind": "mount", "at": 0, "frame": "F4", "sensor": "front", "size": "small_m", "install": "M1"}
+{"seq": 2, "device": "desk", "kind": "shift", "from": 5, "until": 70, "frame": "F4", "ref": "J-1"}
+{"seq": 3, "device": "front", "kind": "pulse", "from": 8, "until": 32, "frame": "F4", "install": "M1", "boot": 2, "start": 231, "end": 9}
+{"seq": 4, "device": "geo", "kind": "distance", "from": 8, "until": 32, "frame": "F4", "min_m": 51, "max_m": 56}
+{"seq": 5, "device": "stand", "kind": "support", "from": 33, "until": 48, "frame": "F4", "raised": true}
+{"seq": 6, "device": "front", "kind": "pulse", "from": 33, "until": 48, "frame": "F4", "install": "M1", "boot": 2, "start": 9, "end": 72}
+{"seq": 7, "device": "front", "kind": "pulse", "from": 50, "until": 68, "frame": "F4", "install": "M1", "boot": 2, "start": 72, "end": 106}
+{"seq": 8, "device": "geo", "kind": "distance", "from": 50, "until": 68, "frame": "F4", "min_m": 10, "max_m": 42}
+{"seq": 9, "device": "bike", "kind": "slip", "from": 50, "until": 68, "frame": "F4", "install": "M1", "support": "inconclusive"}
+{"seq": 10, "device": "desk", "kind": "statement", "at": 71, "shift": "J-1", "frame": "F4", "min_m": 61, "max_m": 98, "refs": [2, 3, 4, 7, 8]}
+{"seq": 11, "device": "bike", "kind": "mount", "at": 80, "frame": "F4", "sensor": "rear", "size": "large_m", "install": "M2"}
+{"seq": 12, "device": "rear", "kind": "pulse", "from": 81, "until": 97, "frame": "F4", "install": "M2", "boot": 3, "start": 0, "end": 19}
+{"seq": 13, "device": "front", "kind": "pulse", "from": 69, "until": 70, "arrived": 101, "frame": "F4", "install": "M1", "boot": 2, "start": 106, "end": 109}
+{"seq": 14, "device": "desk", "kind": "review", "at": 106, "frame": "F4", "install": "M1", "covered": [50, 68], "distance": {"min_m": 18, "max_m": 20}, "finding": "controlled-slip"}
+{"seq": 15, "device": "desk", "kind": "review", "at": 120, "frame": "F4", "install": "M2", "finding": "ready-after-service", "service_m": 0}
+{"seq": 16, "device": "desk", "kind": "shift", "from": 121, "until": 160, "frame": "F4", "ref": "J-2"}
+{"seq": 17, "device": "rear", "kind": "pulse", "from": 121, "until": 159, "frame": "F4", "install": "M2", "boot": 3, "start": 19, "end": 35}

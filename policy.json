@@ -1,0 +1,15 @@
+{
+  "circumference": {
+    "small_m": 1.6,
+    "large_m": 2
+  },
+  "maintenance": {
+    "limit_m": 1000,
+    "slip_check_threshold_m": 45
+  },
+  "previous": {
+    "bike": "F4",
+    "reset_at": 0,
+    "verified_m": 920
+  }
+}
