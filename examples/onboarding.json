@@ -1,0 +1,25 @@
+{
+  "as_of": 0,
+  "fleet": [
+    {
+      "frame": "N1",
+      "wheels": [
+        {
+          "install": "N1-R1",
+          "sensor": "rear",
+          "size": "large_m",
+          "at": 0
+        }
+      ],
+      "shifts": [
+        {
+          "ref": "N1-CREW-A",
+          "from": 10,
+          "until": 70,
+          "rider": "示例骑手",
+          "crew": "甲班"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{"seq": 1, "device": "bike", "kind": "mount", "at": 0, "frame": "N9", "sensor": "rear", "size": "large_m", "install": "W9"}
+{"seq": 2, "device": "desk", "kind": "shift", "from": 0, "until": 10, "frame": "N9", "ref": "CREW-A", "rider": "示例骑手", "crew": "甲班"}
+{"seq": 3, "device": "rear", "kind": "pulse", "from": 0, "until": 10, "frame": "N9", "install": "W9", "boot": 1, "start": 10, "end": 20}
+{"seq": 4, "device": "geo", "kind": "distance", "from": 0, "until": 10, "frame": "N9", "min_m": 19, "max_m": 21}
